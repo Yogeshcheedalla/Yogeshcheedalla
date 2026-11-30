@@ -127,10 +127,10 @@ I build **production-grade software across the full stack**—from **autonomous 
 
 ## 💼 Experience
 
-- **👨‍💻 Software Developer** *(2026 – Present)*
+- **👨‍💻 Software Developer** *(2026)*
   - Engineered full-stack applications and high-throughput RESTful backend services.
   - Optimized API latency, resolved complex production bottlenecks, and drove end-to-end feature delivery.
-- **☁️ Cloud Engineer** *(2026 – Present)*
+- **☁️ Cloud Engineer** *(2026)*
   - Architected and deployed scalable workloads on **AWS EC2 (Linux)** with hardened **IAM**, **VPC**, and **Security Groups**.
   - Built automated deployment workflows, infrastructure monitoring, and uptime optimization pipelines.
 - **📊 Software Engineering Specialist — JPMorgan Chase Job Simulation**
