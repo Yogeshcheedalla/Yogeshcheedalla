@@ -1,187 +1,12 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="100%" alt="Tech Code Banner" />
-</p>
-
-# Hi 👋, I'm Yogesh Cheedalla
-
-<h3 align="center">Software Engineer • Java Developer • Cloud Engineer • AI/ML Enthusiast</h3>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:00f7ff&height=210&section=header&text=Yogesh%20Cheedalla&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Distributed%20Systems%20%E2%80%A2%20Cloud%20%E2%80%A2%20AI%2FML&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Yogesh Cheedalla Header" />
+</div>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;Java+Backend+Engineer;Cloud+Computing+Enthusiast;AI%2FML+Learner;Open+to+Internships+%26+Opportunities" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Full+Stack+%26+Java+Backend+Engineer;Distributed+Systems+%26+Cloud+Architect;AI+Agents+%26+LangChain+Builder;B.Tech+CSE+%40+KL+University+(2024%E2%80%932028);Open+to+Internships+%26+Engineering+Roles" alt="Typing SVG" />
   </a>
 </p>
-
----
-
-# 🚀 About Me
-
-<img align="right" width="350" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" alt="Coding GIF" />
-🎓 B.Tech Computer Science Student at **KL University**
-💻 Passionate about building scalable software systems and solving real-world problems
-☁️ Interested in Cloud Computing, Distributed Systems, and Backend Engineering
-🤖 Exploring AI/ML, LangChain, and intelligent application development
-🌱 Currently improving problem-solving skills through DSA and system design
-
----
-
-# 🛠 Tech Stack
-
-## 💻 Languages
-
-<p>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
-</p>
-
-## ⚙️ Backend & APIs
-
-<p>
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Apache_Kafka-000000?style=for-the-badge&logo=apachekafka"/>
-<img src="https://img.shields.io/badge/Microservices-FF6F00?style=for-the-badge"/>
-</p>
-
-## 🎨 Frontend
-
-<p>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-</p>
-
-## ☁️ Cloud & DevOps
-
-<p>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-</p>
-
-## 🗄 Databases
-
-<p>
-<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-</p>
-
-## 🤖 AI / ML
-
-<p>
-<img src="https://img.shields.io/badge/LangChain-AI-green?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Machine_Learning-FF4088?style=for-the-badge"/>
-</p>
-
-* AI-powered applications
-* Intelligent recommendation systems
-* Skill gap analysis systems
-* AI workflow automation
-
----
-
-# 💼 Experience
-
-## 👨💻 Developer (2026 – Present)
-
-* Worked on full-stack application development
-* Developed scalable backend modules using REST APIs
-* Improved debugging efficiency and optimized response times
-* Collaborated on feature implementation and API integration
-
-## ☁️ Cloud Engineer (2026 – Present)
-
-* Deployed scalable applications on AWS EC2 Linux instances
-* Configured IAM roles, VPC settings, and security groups
-* Implemented infrastructure monitoring and uptime optimization
-* Worked with cloud deployment workflows and automation
-
-## 📊 Software Engineering Specialist
-
-### JPMorgan Chase Software Engineering Job Simulation
-
-* Developed financial data visualization modules
-* Improved trading workflow UX using structured datasets
-* Practiced Agile workflows and CI/CD methodologies
-* Worked with enterprise engineering concepts
-
----
-
-# 🔥 Featured Projects
-
-<div align="center">
-
-## 🤖 AI-Powered Skill Gap Analyzer
-
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/> <img src="https://img.shields.io/badge/AI/ML-FF4088?style=for-the-badge"/> <img src="https://img.shields.io/badge/LangChain-AI-green?style=for-the-badge"/>
-
-<p align="left">
-AI-based platform that analyzes learning gaps and provides intelligent recommendations for improving technical skills and learning paths. 
-</p>
-<img width="100%" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/MachineLearning.svg" height="80" align="right"/>
-
----
-
-## 👥 Peer Collaboration Platform
-
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
-
-<p align="left">
-Built a scalable collaboration platform used by 500+ users with features for communication, teamwork, and productivity enhancement.
-</p>
-
----
-
-## 📈 Financial Visualization Dashboard
-
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/APIs-005571?style=for-the-badge"/>
-
-<p align="left">
-Developed interactive dashboards for analyzing financial datasets and trading workflows inspired by enterprise engineering systems.
-</p>
-
-</div>
-
----
-
-# 🏆 Certifications
-
-✅ Meta Front-End Developer Specialization  
-✅ SnowPro Associate: Platform Certification  
-✅ JPMorgan Chase Software Engineering Job Simulation  
-✅ Tata - Data Visualization: Empowering Business with Effective Insights  
-✅ Database Design and Basic SQL in PostgreSQL  
-
----
-
-# 📚 Education
-
-## 🎓 KL University
-
-Bachelor of Technology (B.Tech) — Computer Science Engineering  
-📍 Vijayawada, Andhra Pradesh, India  
-📅 July 2024 – June 2028  
-
----
-
-# 📈 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Yogeshcheedalla&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Yogeshcheedalla&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Yogeshcheedalla&theme=tokyonight"/>
-</p>
-
----
-
-# 🌐 Connect With Me
 
 <p align="center">
   <a href="mailto:cheedallayogesh05@gmail.com">
@@ -191,23 +16,114 @@ Bachelor of Technology (B.Tech) — Computer Science Engineering
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/Yogeshcheedalla">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=Yogeshcheedalla&color=00F7FF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 ---
 
-# ⚡ Current Focus
+## 🚀 About Me
 
-* Data Structures & Algorithms
-* Scalable Backend Engineering
-* Cloud Architecture & Deployment
-* Distributed Systems
-* AI Engineering & LangChain
-* System Design
+<img align="right" width="320" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" alt="Developer Illustration" />
+
+- 🎓 **B.Tech in Computer Science & Engineering** at **KL University** *(2024 – 2028)*
+- 💻 Building **low-latency distributed systems**, **scalable Java/Spring Boot backends**, and **full-stack platforms**
+- ☁️ Designing cloud-native deployments on **AWS** & **Azure** with Docker, Linux, and CI/CD
+- 🤖 Engineering **autonomous AI agents**, **LangChain** pipelines, and intelligent recommendation systems
+- 🌱 Sharpening **DSA**, **System Design**, and **High-Throughput Architecture**
+
+<br clear="right"/>
 
 ---
 
-# ✨ Quote
+## 🛠 Tech Stack
 
-> “Consistency, curiosity, and continuous learning build great engineers.”
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,python,js,react,spring,kafka,aws,azure,docker,linux,postgres,mongodb,git,github&perline=7" alt="Tech Stack Icons" />
+  </a>
+</p>
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) |
+| **Backend & Systems** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-000000?style=flat-square&logo=apachekafka&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square) ![Microservices](https://img.shields.io/badge/Microservices-FF6F00?style=flat-square) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
+| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white) |
+| **AI / ML** | ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![AI Agents](https://img.shields.io/badge/AI_Agents-8A2BE2?style=flat-square) ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF4088?style=flat-square) |
+
+---
+
+## 🔥 Featured Projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| ⚡ [**Real-Time Distributed Bidding & Auction Clearance Engine**](https://github.com/Yogeshcheedalla/Real-Time-Distributed-Bidding-Auction-Clearance-Engine) | High-throughput, low-latency distributed bidding and auction clearance system engineered for real-time concurrency. | `Distributed Systems` `Backend` `Low Latency` |
+| 🧠 [**Autonomous Agent Orchestration System 2.0**](https://github.com/Yogeshcheedalla/Autonomous-Agent-Orchestration-System-2.0) | Multi-agent orchestration architecture enabling autonomous task decomposition, tool execution, and AI workflow automation. | `Python` `AI Agents` `Orchestration` |
+| 🗄️ [**My Redis Clone**](https://github.com/Yogeshcheedalla/My-Redis-Clone) | Custom in-memory key-value store built from scratch to explore RESP protocol parsing, concurrency, and low-latency data structures. | `Systems` `In-Memory DB` `Networking` |
+| 👥 [**Peer Collaboration & Review Platform**](https://github.com/Yogeshcheedalla/2-2SEM-FULLSTACK-PEER-REVIEW-AND-COLLAB-PLATFORM) | Scalable full-stack peer review and teamwork platform used by **500+ users** for communication and productivity. | `React` `Spring Boot` `MongoDB` |
+| 🤖 **AI-Powered Skill Gap Analyzer** | Intelligent platform that evaluates technical skill gaps and generates personalized learning path recommendations. | `Java` `Python` `LangChain` `AI/ML` |
+| 📈 **Financial Visualization Dashboard** | Interactive analytics dashboard for financial datasets and trading workflows inspired by enterprise engineering systems. | `Java` `SQL` `REST APIs` |
+
+---
+
+## 💼 Experience
+
+- **👨‍💻 Developer** *(2026 – Present)*
+  - Engineered full-stack web applications and scalable RESTful backend modules.
+  - Improved debugging workflows, reduced API response times, and collaborated across feature integrations.
+- **☁️ Cloud Engineer** *(2026 – Present)*
+  - Deployed production workloads on **AWS EC2 (Linux)** with configured **IAM**, **VPC**, and **Security Groups**.
+  - Implemented infrastructure monitoring, uptime optimization, and automated cloud deployment workflows.
+- **📊 Software Engineering Specialist — JPMorgan Chase Job Simulation**
+  - Built financial data visualization modules and improved trading workflow UX using structured datasets.
+  - Applied Agile practices, CI/CD pipelines, and enterprise software engineering standards.
+
+---
+
+## 🏆 Certifications & Education
+
+<details>
+<summary><b>📜 View Certifications (5)</b></summary>
+
+- ✅ **Meta Front-End Developer Specialization**
+- ✅ **SnowPro Associate: Platform Certification**
+- ✅ **JPMorgan Chase Software Engineering Job Simulation**
+- ✅ **Tata — Data Visualization: Empowering Business with Effective Insights**
+- ✅ **Database Design and Basic SQL in PostgreSQL**
+
+</details>
+
+- **🎓 KL University** — *B.Tech in Computer Science & Engineering*  
+  📍 Vijayawada, Andhra Pradesh, India &nbsp;|&nbsp; 📅 July 2024 – June 2028
+
+---
+
+## 📈 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Yogeshcheedalla&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f7ff&icon_color=00f7ff" alt="GitHub Stats" height="175" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yogeshcheedalla&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f7ff" alt="Top Languages" height="175" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Yogeshcheedalla&theme=tokyonight&hide_border=true&background=0d1117&ring=00f7ff&fire=00f7ff&currStreakLabel=00f7ff" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Yogeshcheedalla&theme=tokyonight" alt="Profile Summary" />
+</p>
+
+---
+
+## ⚡ Current Focus
+
+`Data Structures & Algorithms` • `Distributed Systems` • `Spring Boot & Microservices` • `Cloud Architecture (AWS / Azure)` • `AI Agents & LangChain` • `System Design`
+
+> *“Consistency, curiosity, and continuous learning build great engineers.”*
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f7ff,50:161b22,100:0d1117&height=110&section=footer" width="100%" alt="Footer Wave" />
+</div>
