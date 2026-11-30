@@ -142,8 +142,11 @@ I build **production-grade software across the full stack**—from **autonomous 
 ## 🏆 Certifications & Education
 
 <details>
-<summary><b>📜 Verified Certifications (5) — Click to Expand</b></summary>
+<summary><b>📜 Verified Certifications (8) — Click to Expand</b></summary>
 
+- ✅ **AWS Certified Solutions Architect – Associate**
+- ✅ **AWS Certified Cloud Practitioner**
+- ✅ **GitHub Copilot Certification**
 - ✅ **Meta Front-End Developer Specialization**
 - ✅ **SnowPro Associate: Platform Certification**
 - ✅ **JPMorgan Chase Software Engineering Job Simulation**
