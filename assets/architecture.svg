@@ -1,0 +1,61 @@
+<svg width="1200" height="230" viewBox="0 0 1200 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="abg" x1="0" y1="0" x2="1200" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b101b"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="c1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e1b4b" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="c2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#083344" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="c3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#064e3b" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="230" rx="14" fill="url(#abg)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Card 1: AI & Agentic Layer -->
+  <rect x="35" y="32" width="335" height="166" rx="12" fill="url(#c1)" stroke="#818cf8" stroke-width="1.4"/>
+  <text x="58" y="64" fill="#c7d2fe" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">🤖 AI &amp; Agentic Layer</text>
+  <line x1="58" y1="76" x2="345" y2="76" stroke="#818cf8" stroke-opacity="0.3"/>
+  <text x="58" y="102" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">• Multi-Agent Orchestration</text>
+  <text x="58" y="126" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">• PyTorch / TensorFlow / CV</text>
+  <text x="58" y="150" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">• LangChain / RAG / LLMs</text>
+  <text x="58" y="174" fill="#a5b4fc" font-family="Consolas, monospace" font-size="12">→ AKANSHA • CodeStory • DigitStudio</text>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="370" y1="115" x2="432" y2="115" stroke="#00f7ff" stroke-width="2" stroke-dasharray="5 4">
+    <animate attributeName="stroke-dashoffset" from="18" to="0" dur="1.2s" repeatCount="indefinite"/>
+  </line>
+  <polygon points="432,110 442,115 432,120" fill="#00f7ff"/>
+
+  <!-- Card 2: Distributed Core -->
+  <rect x="442" y="32" width="335" height="166" rx="12" fill="url(#c2)" stroke="#00f7ff" stroke-width="1.4"/>
+  <text x="465" y="64" fill="#a5f3fc" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">⚡ Distributed Backend Core</text>
+  <line x1="465" y1="76" x2="752" y2="76" stroke="#00f7ff" stroke-opacity="0.3"/>
+  <text x="465" y="102" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">• Java / Spring Boot / FastAPI</text>
+  <text x="465" y="126" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">• Kafka Streams &amp; Redis Internals</text>
+  <text x="465" y="150" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">• Zero-Delay Bidding &amp; Search</text>
+  <text x="465" y="174" fill="#67e8f9" font-family="Consolas, monospace" font-size="12">→ Auction Engine • Redis Clone • DAAS</text>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="777" y1="115" x2="839" y2="115" stroke="#34d399" stroke-width="2" stroke-dasharray="5 4">
+    <animate attributeName="stroke-dashoffset" from="18" to="0" dur="1.2s" repeatCount="indefinite"/>
+  </line>
+  <polygon points="839,110 849,115 839,120" fill="#34d399"/>
+
+  <!-- Card 3: Cloud & Delivery -->
+  <rect x="849" y="32" width="316" height="166" rx="12" fill="url(#c3)" stroke="#34d399" stroke-width="1.4"/>
+  <text x="872" y="64" fill="#a7f3d0" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">☁️ Cloud &amp; Production</text>
+  <line x1="872" y1="76" x2="1142" y2="76" stroke="#34d399" stroke-opacity="0.3"/>
+  <text x="872" y="102" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">• AWS (EC2, IAM, VPC) &amp; Azure</text>
+  <text x="872" y="126" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">• Docker, Linux &amp; CI/CD</text>
+  <text x="872" y="150" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">• PostgreSQL, MongoDB &amp; React</text>
+  <text x="872" y="174" fill="#6ee7b7" font-family="Consolas, monospace" font-size="12">→ 500+ Users • High Availability</text>
+</svg>

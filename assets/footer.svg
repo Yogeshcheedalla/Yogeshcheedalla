@@ -1,20 +1,23 @@
-<svg width="1200" height="80" viewBox="0 0 1200 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="84" viewBox="0 0 1200 84" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="fbg" x1="0" y1="0" x2="1200" y2="80" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="50%" stop-color="#111827"/>
-      <stop offset="100%" stop-color="#0a192f"/>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1200" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#091526"/>
     </linearGradient>
     <linearGradient id="fline" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#00f7ff" stop-opacity="0"/>
-      <stop offset="35%" stop-color="#00f7ff" stop-opacity="0.75"/>
-      <stop offset="65%" stop-color="#6366f1" stop-opacity="0.75"/>
+      <stop offset="30%" stop-color="#00f7ff" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#818cf8" stop-opacity="0.85"/>
       <stop offset="100%" stop-color="#00f7ff" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="80" rx="12" fill="url(#fbg)"/>
-  <rect x="80" y="2" width="1040" height="2" fill="url(#fline)"/>
-  <text x="600" y="47" text-anchor="middle" fill="#94a3b8" font-family="Consolas, 'Fira Code', monospace" font-size="14" font-weight="500">
+  <rect width="1200" height="84" rx="14" fill="url(#fbg)" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="100" y="2" width="1000" height="2.5" fill="url(#fline)"/>
+  <text x="600" y="38" text-anchor="middle" fill="#e2e8f0" font-family="Consolas, 'Fira Code', monospace" font-size="13.5" font-weight="600">
     "Consistency, curiosity, and engineering rigor build systems that scale."
+  </text>
+  <text x="600" y="62" text-anchor="middle" fill="#00f7ff" font-family="Consolas, 'Fira Code', monospace" font-size="11.5">
+    [ STATUS: READY_FOR_INTERNSHIPS ]  •  AI/ML  •  BACKEND  •  DISTRIBUTED_SYSTEMS  •  CLOUD
   </text>
 </svg>

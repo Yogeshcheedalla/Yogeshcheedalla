@@ -21,6 +21,16 @@
   <img src="https://komarev.com/ghpvc/?username=Yogeshcheedalla&color=00F7FF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
+<p align="center">
+  <a href="#-engineering-profile">Profile</a> •
+  <a href="#-how-i-architect-systems">Architecture</a> •
+  <a href="#-tech-stack">Tech Stack</a> •
+  <a href="#-flagship-engineering-projects">Projects</a> •
+  <a href="#-experience">Experience</a> •
+  <a href="#-certifications--education">Certifications</a> •
+  <a href="#-github-analytics">Analytics</a>
+</p>
+
 ---
 
 ## ⚡ Engineering Profile
@@ -28,56 +38,22 @@
 ```yaml
 role: "AI/ML Engineer & Full-Stack Distributed Systems Developer"
 education: "B.Tech CSE @ KL University (2024 – 2028)"
-core_strengths:
-  - "AI/ML & Agentic Systems (LLMs, LangChain, Multi-Agent Orchestration, Computer Vision)"
-  - "Distributed & High-Throughput Backends (Java, Spring Boot, Kafka, Redis, Microservices)"
-  - "Cloud Infrastructure & DevOps (AWS EC2/IAM/VPC, Azure, Docker, Linux, CI/CD)"
-  - "End-to-End Product Delivery (React, REST APIs, PostgreSQL, MongoDB)"
+highlights:
+  - "12+ Flagship Systems across AI/ML, Multi-Agent Orchestration & Distributed Backends"
+  - "8 Verified Certifications (AWS Associate, AWS Cloud Practitioner, GitHub Copilot, Meta, SnowPro)"
+  - "500+ Active Users served on full-stack collaboration infrastructure"
 availability: "Open to AI/ML, Backend, Cloud & Software Engineering Internships"
 ```
 
-I build **production-grade software across the full stack**—from **autonomous multi-agent AI systems and machine learning pipelines** to **low-latency distributed engines, custom storage primitives, and cloud-deployed applications**. Whether the problem requires training/deploying ML models, orchestrating LLM agents, or architecting fault-tolerant backend services, I ship clean, scalable, and measurable solutions.
+I build **production-grade software across the full stack**—from **autonomous multi-agent AI systems and machine learning pipelines** to **low-latency distributed engines, custom storage primitives, and cloud-deployed applications**. Whether the task demands training/deploying ML models, orchestrating LLM agents, or architecting fault-tolerant backend services, I deliver clean, scalable, and measurable engineering.
 
 ---
 
-## 🧠 Core Capabilities
+## 🏗️ How I Architect Systems
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 AI, Machine Learning & Agents</h3>
-      <ul>
-        <li><b>Autonomous Multi-Agent Systems:</b> Task decomposition, tool-use orchestration, self-learning agent loops, and desktop AI layers.</li>
-        <li><b>Applied ML & Vision:</b> Model training, inference pipelines, digit/image recognition, and intelligent recommendation engines.</li>
-        <li><b>LLM Engineering:</b> LangChain workflows, semantic search, RAG pipelines, and AI-assisted code/content generation.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ Distributed Systems & Backend</h3>
-      <ul>
-        <li><b>Low-Latency Architecture:</b> Real-time bidding & auction clearance engines, concurrency control, and event-driven pipelines.</li>
-        <li><b>Systems Internals:</b> Custom in-memory key-value store (Redis clone), private search indexing, and multi-region read labs.</li>
-        <li><b>Enterprise APIs:</b> Java, Spring Boot, Python, FastAPI, Apache Kafka, RESTful microservices, and database optimization.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>☁️ Cloud, Infrastructure & DevOps</h3>
-      <ul>
-        <li><b>AWS & Azure:</b> EC2 Linux deployments, IAM policies, VPC networking, security groups, and uptime monitoring.</li>
-        <li><b>Containers & Automation:</b> Dockerized services, Linux system administration, GitHub Actions CI/CD, and automated workflows.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎨 Full-Stack & Data Engineering</h3>
-      <ul>
-        <li><b>Modern Web Apps:</b> React, JavaScript/TypeScript, HTML5/CSS3, and responsive interactive dashboards.</li>
-        <li><b>Data Layer:</b> PostgreSQL, MongoDB, Snowflake fundamentals, and high-volume structured financial/user datasets.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/architecture.svg" width="100%" alt="End-to-End Engineering Architecture" />
+</div>
 
 ---
 
@@ -109,8 +85,6 @@ I build **production-grade software across the full stack**—from **autonomous 
 | [**Autonomous Agent Orchestration System 2.0**](https://github.com/Yogeshcheedalla/Autonomous-Agent-Orchestration-System-2.0) | Multi-agent orchestration engine for autonomous task planning, tool execution, and coordinated AI workflows. | `Python` `AI Agents` `Orchestration` |
 | [**My Self-Learning AI Agent System**](https://github.com/Yogeshcheedalla/My-Self-Learning-AI-Agent-System) | Adaptive agent architecture designed for iterative feedback loops, memory retention, and continuous task improvement. | `AI/ML` `Agents` `Python` |
 | [**Digit Vision Studio**](https://github.com/Yogeshcheedalla/digit-vision-studio) | Interactive machine learning & computer vision studio for real-time digit recognition and model experimentation. | `ML` `Computer Vision` `Python` |
-| [**CodeStory AI**](https://github.com/Yogeshcheedalla/codestory-ai) | AI-powered developer tool that transforms codebases and workflows into structured, readable narratives. | `LLMs` `Developer Tools` |
-| [**AI Website Crawler & Code Generator**](https://github.com/Yogeshcheedalla/AI-Website-Crawler-Code-Generator) | Automated web crawler paired with AI-driven code synthesis for rapid extraction and scaffolding. | `AI` `Web Crawling` `CodeGen` |
 
 ### ⚡ Distributed Systems, Infrastructure & Full-Stack
 
@@ -119,9 +93,19 @@ I build **production-grade software across the full stack**—from **autonomous 
 | [**Real-Time Distributed Bidding & Auction Clearance Engine**](https://github.com/Yogeshcheedalla/Real-Time-Distributed-Bidding-Auction-Clearance-Engine) | High-throughput, low-latency distributed bidding and auction clearance architecture engineered for strict concurrency and zero-delay execution. | `Distributed Systems` `Backend` `Low Latency` |
 | [**My Redis Clone**](https://github.com/Yogeshcheedalla/My-Redis-Clone) | Custom in-memory key-value store built from scratch implementing command parsing, in-memory storage, and concurrent client handling. | `Systems` `In-Memory DB` `Networking` |
 | [**Aurora Multi-Region Read Lab (DAAS)**](https://github.com/Yogeshcheedalla/aurora-multi-region-read-lab-DAAS) | Multi-region database read-scaling lab exploring replication lag, read routing, and distributed data availability. | `Cloud` `Distributed DB` `Architecture` |
-| [**My Private Search Engine**](https://github.com/Yogeshcheedalla/My-private-search-engine) | Privacy-first custom search engine implementing indexing, query processing, and relevance ranking. | `Search` `Indexing` `Backend` |
 | [**Peer Collaboration & Review Platform**](https://github.com/Yogeshcheedalla/2-2SEM-FULLSTACK-PEER-REVIEW-AND-COLLAB-PLATFORM) | Production full-stack collaboration and peer-review platform serving **500+ users** with real-time teamwork workflows. | `React` `Spring Boot` `MongoDB` |
+
+<details>
+<summary><b>📂 More Projects & Developer Tools (4) — Click to Expand</b></summary>
+
+| Project | Engineering Highlights | Stack |
+| :--- | :--- | :--- |
+| [**CodeStory AI**](https://github.com/Yogeshcheedalla/codestory-ai) | AI-powered developer tool that transforms codebases and workflows into structured, readable narratives. | `LLMs` `Developer Tools` |
+| [**AI Website Crawler & Code Generator**](https://github.com/Yogeshcheedalla/AI-Website-Crawler-Code-Generator) | Automated web crawler paired with AI-driven code synthesis for rapid extraction and scaffolding. | `AI` `Web Crawling` `CodeGen` |
+| [**My Private Search Engine**](https://github.com/Yogeshcheedalla/My-private-search-engine) | Privacy-first custom search engine implementing indexing, query processing, and relevance ranking. | `Search` `Indexing` `Backend` |
 | [**Home Services Marketplace**](https://github.com/Yogeshcheedalla/home-services-marketplace) | End-to-end two-sided marketplace platform with service discovery, booking flows, and backend APIs. | `Full-Stack` `REST APIs` `Database` |
+
+</details>
 
 ---
 
@@ -180,10 +164,6 @@ I build **production-grade software across the full stack**—from **autonomous 
 </p>
 
 ---
-
-<p align="center">
-  <b>Open to AI/ML, Backend, Distributed Systems & Full-Stack Internships — Let's build something impactful.</b>
-</p>
 
 <div align="center">
   <img src="./assets/footer.svg" width="100%" alt="Footer Banner" />
