@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:00f7ff&height=220&section=header&text=Yogesh%20Cheedalla&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=AI%2FML%20Engineer%20%E2%80%A2%20Distributed%20Systems%20%E2%80%A2%20Full-Stack%20%26%20Cloud%20Developer&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Yogesh Cheedalla Banner" />
+  <img src="./assets/header.svg" width="100%" alt="Yogesh Cheedalla Banner" />
 </div>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=900&color=00F7FF&center=true&vCenter=true&width=820&lines=AI+%26+ML+Systems+Engineer+%7C+Autonomous+Agents+%26+LLMs;Distributed+Systems+%26+Low-Latency+Backend+Developer;Java+%E2%80%A2+Python+%E2%80%A2+Spring+Boot+%E2%80%A2+Kafka+%E2%80%A2+AWS+%E2%80%A2+Azure;Shipping+Production+Software+from+Model+to+Cloud;Ready+for+AI%2FML%2C+Backend+%26+Full-Stack+Internships" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=20&duration=2600&pause=900&color=00F7FF&center=true&vCenter=true&width=900&lines=AI+%26+ML+Engineer+%7C+Autonomous+Agents+%26+LLMs;Distributed+Systems+%26+Low-Latency+Backend+Dev;Java+%E2%80%A2+Python+%E2%80%A2+Spring+Boot+%E2%80%A2+Kafka+%E2%80%A2+AWS;Shipping+Production+Software+from+Model+to+Cloud;Open+to+AI%2FML%2C+Backend+%26+Full-Stack+Internships" alt="Typing SVG" />
   </a>
 </p>
 
@@ -172,6 +172,10 @@ I build **production-grade software across the full stack**—from **autonomous 
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Yogeshcheedalla&theme=tokyonight" alt="Profile Summary" />
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Yogeshcheedalla/Yogeshcheedalla/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+</p>
+
 ---
 
 <p align="center">
@@ -179,5 +183,5 @@ I build **production-grade software across the full stack**—from **autonomous 
 </p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f7ff,50:161b22,100:0d1117&height=110&section=footer" width="100%" alt="Footer Wave" />
+  <img src="./assets/footer.svg" width="100%" alt="Footer Banner" />
 </div>
